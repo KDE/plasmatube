@@ -2,6 +2,7 @@
 // SPDX-License-Identifier: GPL-3.0-or-later
 
 import QtQuick
+import QtQuick.Controls as QQC2
 
 import org.kde.kirigami as Kirigami
 
@@ -92,11 +93,9 @@ Kirigami.NavigationTabBar {
             icon.name: "settings-configure"
             text: i18n("Settings")
             onTriggered: {
-                while (applicationWindow().pageStack.depth > 0) {
-                    applicationWindow().pageStack.pop();
-                }
-                applicationWindow().pageStack.push(Qt.createComponent("org.kde.plasmatube", "SettingsPage"), {}, {title: i18nc("@title:window", "Settings")});
-                applicationWindow().closePlayer();
+                const component = Qt.createComponent("org.kde.plasmatube", "SettingsView");
+                const view = component.createObject(QQC2.Overlay.overlay);
+                view.open();
             }
         }
     ]

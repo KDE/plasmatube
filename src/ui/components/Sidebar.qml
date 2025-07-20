@@ -189,7 +189,9 @@ Kirigami.OverlayDrawer {
                     text: i18nc("@action:button Open settings dialog", "Settings")
 
                     onClicked: {
-                        applicationWindow().pageStack.pushDialogLayer(Qt.createComponent("org.kde.plasmatube", "SettingsPage"), {}, {title: i18nc("@title:window", "Settings")});
+                        const component = Qt.createComponent("org.kde.plasmatube", "SettingsView");
+                const view = component.createObject(QQC2.Overlay.overlay);
+                view.open();
                     }
                 }
             }
