@@ -30,13 +30,14 @@ QString VideoSource::uuid() const
 
 QString VideoSource::url() const
 {
-    return m_config.url();
+    // So it works similarly to AbstractApi::apiUrl
+    return QUrl::fromUserInput(m_config.url()).toString();
 }
 
 void VideoSource::setUrl(const QString &url)
 {
     if (m_config.url() != url) {
-        m_api->setApiHost(url);
+        m_api->setApiUrl(url);
         m_config.setUrl(url);
         m_config.save();
         Q_EMIT urlChanged();
@@ -168,8 +169,7 @@ void VideoSource::createApi()
     }
     connect(m_api, &QInvidious::AbstractApi::credentialsChanged, this, &VideoSource::credentialsChanged);
     connect(m_api, &QInvidious::AbstractApi::canLogInChanged, this, &VideoSource::canLogInChanged);
-    m_api->setApiHost(m_config.url());
-    m_api->setApiProtocol(m_config.protocol());
+    m_api->setApiUrl(m_config.url());
     m_api->loadCredentials(m_key);
 }
 

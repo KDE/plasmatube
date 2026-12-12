@@ -86,11 +86,8 @@ public:
      */
     virtual void wipeCredentials(const QString &prefix) = 0;
 
-    void setApiHost(const QString &host);
-    QString apiHost() const;
-
-    void setApiProtocol(const QString &protocol);
-    QString apiProtocol() const;
+    void setApiUrl(const QString &url);
+    [[nodiscard]] QUrl apiUrl(const QString &path) const;
 
     /**
      * @brief Should be called once the login page is shown. Required by some API backends to prepare.
@@ -134,11 +131,8 @@ Q_SIGNALS:
     void credentialsChanged();
     void apiHostChanged();
     void canLogInChanged();
-    void apiProtocolChanged();
 
 protected:
-    QUrl apiUrl(const QString &path) const;
-
     template<typename T>
     QFuture<T> reportResults(QNetworkReply *reply, std::function<T(QNetworkReply *)> processs)
     {
@@ -200,8 +194,7 @@ protected:
     QNetworkAccessManager *m_netManager;
     QString m_region;
     QString m_language;
-    QString m_apiHost;
-    QString m_apiProtocol;
+    QString m_apiUrl;
 };
 
 }

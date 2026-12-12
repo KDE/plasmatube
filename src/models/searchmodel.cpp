@@ -42,7 +42,7 @@ QVariant SearchModel::data(const QModelIndex &index, int role) const
         case ThumbnailRole: {
             const auto thumbnailUrl = video.thumbnail(QStringLiteral("medium")).url();
             if (thumbnailUrl.isRelative()) {
-                return QUrl(PlasmaTube::instance().sourceManager()->selectedSource()->api()->apiHost() + thumbnailUrl.toString(QUrl::FullyEncoded));
+                return PlasmaTube::instance().sourceManager()->selectedSource()->api()->apiUrl(thumbnailUrl.toString(QUrl::FullyEncoded));
             }
             return thumbnailUrl;
         }
