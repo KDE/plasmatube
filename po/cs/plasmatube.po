@@ -6,7 +6,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: plasmatube\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
-"POT-Creation-Date: 2026-11-06 00:50+0000\n"
+"POT-Creation-Date: 2026-12-17 00:59+0000\n"
 "PO-Revision-Date: 2026-12-06 23:26+0100\n"
 "Last-Translator: Libor Filípek <libor.filipek@gmail.com>\n"
 "Language-Team: Czech <kde-i18n-doc@kde.org>\n"
@@ -190,25 +190,18 @@ msgctxt "@info:placeholder"
 msgid "No Playlists"
 msgstr "Žádné seznamy skladeb"
 
-#: ui/components/BottomNavBar.qml:70
+#: ui/components/BottomNavBar.qml:71
 #, kde-format
 msgid "Videos"
 msgstr "Videa"
 
-#: ui/components/BottomNavBar.qml:82 ui/SearchPage.qml:16
+#: ui/components/BottomNavBar.qml:83 ui/SearchPage.qml:16
 #, kde-format
 msgid "Search"
 msgstr "Hledat"
 
-#: ui/components/BottomNavBar.qml:93 ui/videoplayer/VideoControls.qml:326
+#: ui/components/BottomNavBar.qml:94 ui/videoplayer/VideoControls.qml:331
 #, kde-format
-msgid "Settings"
-msgstr "Nastavení"
-
-#: ui/components/BottomNavBar.qml:98 ui/components/Sidebar.qml:192
-#: ui/loginflow/WelcomePage.qml:84
-#, kde-format
-msgctxt "@title:window"
 msgid "Settings"
 msgstr "Nastavení"
 
@@ -621,7 +614,7 @@ msgctxt "@label"
 msgid "Are you sure you want to remove this source?"
 msgstr "Opravdu si přejete odstranit tento zdroj?"
 
-#: ui/settings/GeneralPage.qml:14 ui/settings/SettingsPage.qml:15
+#: ui/settings/GeneralPage.qml:14 ui/settings/SettingsView.qml:15
 #, kde-format
 msgid "General"
 msgstr "Obecné"
@@ -821,22 +814,22 @@ msgstr "Uživatel"
 msgid "Apply"
 msgstr "Použít"
 
-#: ui/settings/SettingsPage.qml:21 ui/settings/SourcesPage.qml:17
+#: ui/settings/SettingsView.qml:21 ui/settings/SourcesPage.qml:17
 #, kde-format
 msgid "Sources"
 msgstr "Zdroje"
 
-#: ui/settings/SettingsPage.qml:27
+#: ui/settings/SettingsView.qml:27
 #, kde-format
 msgid "Network Proxy"
 msgstr "Síťová proxy"
 
-#: ui/settings/SettingsPage.qml:33
+#: ui/settings/SettingsView.qml:33
 #, kde-format
 msgid "About PlasmaTube"
 msgstr "O aplikaci PlasmaTube"
 
-#: ui/settings/SettingsPage.qml:39
+#: ui/settings/SettingsView.qml:39
 #, kde-format
 msgid "About KDE"
 msgstr "O prostředí KDE"
@@ -958,37 +951,37 @@ msgstr "Trendy"
 msgid "Picture in Picture"
 msgstr "Obraz v obrazu (PiP)"
 
-#: ui/videoplayer/VideoControls.qml:106
+#: ui/videoplayer/VideoControls.qml:107
 #, kde-format
 msgctxt "@action:button"
 msgid "Video settings"
 msgstr "Nastavení videa"
 
-#: ui/videoplayer/VideoControls.qml:139
+#: ui/videoplayer/VideoControls.qml:140
 #, kde-format
 msgctxt "@action:button"
 msgid "Seek backward"
 msgstr "Zpětný posun"
 
-#: ui/videoplayer/VideoControls.qml:181
+#: ui/videoplayer/VideoControls.qml:182
 #, kde-format
 msgctxt "@action:button"
 msgid "Play"
 msgstr "Přehrát"
 
-#: ui/videoplayer/VideoControls.qml:226
+#: ui/videoplayer/VideoControls.qml:227
 #, kde-format
 msgctxt "@action:button"
 msgid "Seek forward"
 msgstr "Posun vpřed"
 
-#: ui/videoplayer/VideoControls.qml:269
+#: ui/videoplayer/VideoControls.qml:270
 #, kde-format
 msgctxt "@action:button"
 msgid "Fullscreen"
 msgstr "Celá obrazovka"
 
-#: ui/videoplayer/VideoControls.qml:296
+#: ui/videoplayer/VideoControls.qml:297
 #, kde-format
 msgctxt "@action:button"
 msgid "Picture-in-picture"
@@ -1086,3 +1079,7 @@ msgstr "Vymazat"
 #, kde-format
 msgid "Loading…"
 msgstr "Probíhá načítání…"
+
+#~ msgctxt "@title:window"
+#~ msgid "Settings"
+#~ msgstr "Nastavení"

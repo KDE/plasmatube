@@ -6,7 +6,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: plasmatube\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
-"POT-Creation-Date: 2026-11-06 00:50+0000\n"
+"POT-Creation-Date: 2026-12-17 00:59+0000\n"
 "PO-Revision-Date: 2025-12-25 17:56+0100\n"
 "Last-Translator: Freek de Kruijf <freekdekruijf@kde.nl>\n"
 "Language-Team: \n"
@@ -190,25 +190,18 @@ msgctxt "@info:placeholder"
 msgid "No Playlists"
 msgstr "Geen afspeellijsten"
 
-#: ui/components/BottomNavBar.qml:70
+#: ui/components/BottomNavBar.qml:71
 #, kde-format
 msgid "Videos"
 msgstr "Video's"
 
-#: ui/components/BottomNavBar.qml:82 ui/SearchPage.qml:16
+#: ui/components/BottomNavBar.qml:83 ui/SearchPage.qml:16
 #, kde-format
 msgid "Search"
 msgstr "Zoeken"
 
-#: ui/components/BottomNavBar.qml:93 ui/videoplayer/VideoControls.qml:326
+#: ui/components/BottomNavBar.qml:94 ui/videoplayer/VideoControls.qml:331
 #, kde-format
-msgid "Settings"
-msgstr "Instellingen"
-
-#: ui/components/BottomNavBar.qml:98 ui/components/Sidebar.qml:192
-#: ui/loginflow/WelcomePage.qml:84
-#, kde-format
-msgctxt "@title:window"
 msgid "Settings"
 msgstr "Instellingen"
 
@@ -620,7 +613,7 @@ msgctxt "@label"
 msgid "Are you sure you want to remove this source?"
 msgstr "Wilt u deze bron verwijderen?"
 
-#: ui/settings/GeneralPage.qml:14 ui/settings/SettingsPage.qml:15
+#: ui/settings/GeneralPage.qml:14 ui/settings/SettingsView.qml:15
 #, kde-format
 msgid "General"
 msgstr "Algemeen"
@@ -822,22 +815,22 @@ msgstr "Gebruiker"
 msgid "Apply"
 msgstr "Toepassen"
 
-#: ui/settings/SettingsPage.qml:21 ui/settings/SourcesPage.qml:17
+#: ui/settings/SettingsView.qml:21 ui/settings/SourcesPage.qml:17
 #, kde-format
 msgid "Sources"
 msgstr "Bronnen"
 
-#: ui/settings/SettingsPage.qml:27
+#: ui/settings/SettingsView.qml:27
 #, kde-format
 msgid "Network Proxy"
 msgstr "Netwerkproxy"
 
-#: ui/settings/SettingsPage.qml:33
+#: ui/settings/SettingsView.qml:33
 #, kde-format
 msgid "About PlasmaTube"
 msgstr "Info over PlasmaTube"
 
-#: ui/settings/SettingsPage.qml:39
+#: ui/settings/SettingsView.qml:39
 #, kde-format
 msgid "About KDE"
 msgstr "Over KDE"
@@ -957,37 +950,37 @@ msgstr "Trending"
 msgid "Picture in Picture"
 msgstr "Picture-in-picture"
 
-#: ui/videoplayer/VideoControls.qml:106
+#: ui/videoplayer/VideoControls.qml:107
 #, kde-format
 msgctxt "@action:button"
 msgid "Video settings"
 msgstr "Video-instellingen"
 
-#: ui/videoplayer/VideoControls.qml:139
+#: ui/videoplayer/VideoControls.qml:140
 #, kde-format
 msgctxt "@action:button"
 msgid "Seek backward"
 msgstr "Achterwaarts zoeken"
 
-#: ui/videoplayer/VideoControls.qml:181
+#: ui/videoplayer/VideoControls.qml:182
 #, kde-format
 msgctxt "@action:button"
 msgid "Play"
 msgstr "Afspelen"
 
-#: ui/videoplayer/VideoControls.qml:226
+#: ui/videoplayer/VideoControls.qml:227
 #, kde-format
 msgctxt "@action:button"
 msgid "Seek forward"
 msgstr "Voorwaarts zoeken"
 
-#: ui/videoplayer/VideoControls.qml:269
+#: ui/videoplayer/VideoControls.qml:270
 #, kde-format
 msgctxt "@action:button"
 msgid "Fullscreen"
 msgstr "Volledig scherm"
 
-#: ui/videoplayer/VideoControls.qml:296
+#: ui/videoplayer/VideoControls.qml:297
 #, kde-format
 msgctxt "@action:button"
 msgid "Picture-in-picture"
@@ -1085,6 +1078,10 @@ msgstr "Wissen"
 #, kde-format
 msgid "Loading…"
 msgstr "Bezig met laden…"
+
+#~ msgctxt "@title:window"
+#~ msgid "Settings"
+#~ msgstr "Instellingen"
 
 #~ msgid "Popular"
 #~ msgstr "Populair"

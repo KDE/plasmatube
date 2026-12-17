@@ -7,7 +7,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: plasmatube\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
-"POT-Creation-Date: 2026-11-06 00:50+0000\n"
+"POT-Creation-Date: 2026-12-17 00:59+0000\n"
 "PO-Revision-Date: 2025-12-25 03:31+0100\n"
 "Last-Translator: Temuri Doghonadze <temuri.doghonadze@gmail.com>\n"
 "Language-Team: Georgian <kde-i18n-doc@kde.org>\n"
@@ -191,27 +191,20 @@ msgctxt "@info:placeholder"
 msgid "No Playlists"
 msgstr "დასაკრავი სიების გარეშე"
 
-#: ui/components/BottomNavBar.qml:70
+#: ui/components/BottomNavBar.qml:71
 #, kde-format
 msgid "Videos"
 msgstr "ვიდეო"
 
-#: ui/components/BottomNavBar.qml:82 ui/SearchPage.qml:16
+#: ui/components/BottomNavBar.qml:83 ui/SearchPage.qml:16
 #, kde-format
 msgid "Search"
 msgstr "ძებნა"
 
-#: ui/components/BottomNavBar.qml:93 ui/videoplayer/VideoControls.qml:326
+#: ui/components/BottomNavBar.qml:94 ui/videoplayer/VideoControls.qml:331
 #, kde-format
 msgid "Settings"
 msgstr "პარამეტრები"
-
-#: ui/components/BottomNavBar.qml:98 ui/components/Sidebar.qml:192
-#: ui/loginflow/WelcomePage.qml:84
-#, kde-format
-msgctxt "@title:window"
-msgid "Settings"
-msgstr "მორგება"
 
 #: ui/components/Comments.qml:97
 #, kde-format
@@ -621,7 +614,7 @@ msgctxt "@label"
 msgid "Are you sure you want to remove this source?"
 msgstr "დარწმუნებული ბრძანდებით, რომ გნებავთ წაშალოთ ეს წყარო?"
 
-#: ui/settings/GeneralPage.qml:14 ui/settings/SettingsPage.qml:15
+#: ui/settings/GeneralPage.qml:14 ui/settings/SettingsView.qml:15
 #, kde-format
 msgid "General"
 msgstr "ძირითადი"
@@ -821,22 +814,22 @@ msgstr "მომხმარებელი"
 msgid "Apply"
 msgstr "გადატარება"
 
-#: ui/settings/SettingsPage.qml:21 ui/settings/SourcesPage.qml:17
+#: ui/settings/SettingsView.qml:21 ui/settings/SourcesPage.qml:17
 #, kde-format
 msgid "Sources"
 msgstr "წყაროები"
 
-#: ui/settings/SettingsPage.qml:27
+#: ui/settings/SettingsView.qml:27
 #, kde-format
 msgid "Network Proxy"
 msgstr "ქსელის პროქსი"
 
-#: ui/settings/SettingsPage.qml:33
+#: ui/settings/SettingsView.qml:33
 #, kde-format
 msgid "About PlasmaTube"
 msgstr "PlasmaTube-ის შესახებ"
 
-#: ui/settings/SettingsPage.qml:39
+#: ui/settings/SettingsView.qml:39
 #, kde-format
 msgid "About KDE"
 msgstr "KDE-ს შესახებ"
@@ -956,37 +949,37 @@ msgstr "ტრენდები"
 msgid "Picture in Picture"
 msgstr "სურათი სურათში"
 
-#: ui/videoplayer/VideoControls.qml:106
+#: ui/videoplayer/VideoControls.qml:107
 #, kde-format
 msgctxt "@action:button"
 msgid "Video settings"
 msgstr "ვიდეოს პარამეტრები"
 
-#: ui/videoplayer/VideoControls.qml:139
+#: ui/videoplayer/VideoControls.qml:140
 #, kde-format
 msgctxt "@action:button"
 msgid "Seek backward"
 msgstr "უკან გადახვევა"
 
-#: ui/videoplayer/VideoControls.qml:181
+#: ui/videoplayer/VideoControls.qml:182
 #, kde-format
 msgctxt "@action:button"
 msgid "Play"
 msgstr "დაკვრა"
 
-#: ui/videoplayer/VideoControls.qml:226
+#: ui/videoplayer/VideoControls.qml:227
 #, kde-format
 msgctxt "@action:button"
 msgid "Seek forward"
 msgstr "წინ გადახვევა"
 
-#: ui/videoplayer/VideoControls.qml:269
+#: ui/videoplayer/VideoControls.qml:270
 #, kde-format
 msgctxt "@action:button"
 msgid "Fullscreen"
 msgstr "მთელს ეკრანზე"
 
-#: ui/videoplayer/VideoControls.qml:296
+#: ui/videoplayer/VideoControls.qml:297
 #, kde-format
 msgctxt "@action:button"
 msgid "Picture-in-picture"
@@ -1084,6 +1077,10 @@ msgstr "გასუფთავება"
 #, kde-format
 msgid "Loading…"
 msgstr "ჩატვირთვა…"
+
+#~ msgctxt "@title:window"
+#~ msgid "Settings"
+#~ msgstr "მორგება"
 
 #~ msgid "Popular"
 #~ msgstr "პოპულარული"

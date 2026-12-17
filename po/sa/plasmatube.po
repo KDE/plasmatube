@@ -9,7 +9,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: plasmatube\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
-"POT-Creation-Date: 2026-11-06 00:50+0000\n"
+"POT-Creation-Date: 2026-12-17 00:59+0000\n"
 "PO-Revision-Date: 2025-03-02 14:45+0530\n"
 "Last-Translator: Shreekant Kalwar <skkalwar999@gmail.com>\n"
 "Language-Team: Sanskrit <kde-i18n-doc@kde.org>\n"
@@ -198,25 +198,18 @@ msgctxt "@info:placeholder"
 msgid "No Playlists"
 msgstr "प्लेलिस्ट्"
 
-#: ui/components/BottomNavBar.qml:70
+#: ui/components/BottomNavBar.qml:71
 #, kde-format
 msgid "Videos"
 msgstr "विडियो"
 
-#: ui/components/BottomNavBar.qml:82 ui/SearchPage.qml:16
+#: ui/components/BottomNavBar.qml:83 ui/SearchPage.qml:16
 #, kde-format
 msgid "Search"
 msgstr "अन्वेषण"
 
-#: ui/components/BottomNavBar.qml:93 ui/videoplayer/VideoControls.qml:326
+#: ui/components/BottomNavBar.qml:94 ui/videoplayer/VideoControls.qml:331
 #, kde-format
-msgid "Settings"
-msgstr "सेटिंग्स्"
-
-#: ui/components/BottomNavBar.qml:98 ui/components/Sidebar.qml:192
-#: ui/loginflow/WelcomePage.qml:84
-#, kde-format
-msgctxt "@title:window"
 msgid "Settings"
 msgstr "सेटिंग्स्"
 
@@ -627,7 +620,7 @@ msgctxt "@label"
 msgid "Are you sure you want to remove this source?"
 msgstr "किं भवन्तः निश्चितरूपेण एतत् स्रोतं हर्तुं इच्छन्ति?"
 
-#: ui/settings/GeneralPage.qml:14 ui/settings/SettingsPage.qml:15
+#: ui/settings/GeneralPage.qml:14 ui/settings/SettingsView.qml:15
 #, kde-format
 msgid "General"
 msgstr "सामान्य"
@@ -831,22 +824,22 @@ msgstr "उपयोक्ता"
 msgid "Apply"
 msgstr "आचरतु"
 
-#: ui/settings/SettingsPage.qml:21 ui/settings/SourcesPage.qml:17
+#: ui/settings/SettingsView.qml:21 ui/settings/SourcesPage.qml:17
 #, kde-format
 msgid "Sources"
 msgstr "स्रोतः"
 
-#: ui/settings/SettingsPage.qml:27
+#: ui/settings/SettingsView.qml:27
 #, kde-format
 msgid "Network Proxy"
 msgstr "संजाल प्रॉक्सी"
 
-#: ui/settings/SettingsPage.qml:33
+#: ui/settings/SettingsView.qml:33
 #, kde-format
 msgid "About PlasmaTube"
 msgstr "PlasmaTube विषये"
 
-#: ui/settings/SettingsPage.qml:39
+#: ui/settings/SettingsView.qml:39
 #, kde-format
 msgid "About KDE"
 msgstr "KDE विषये"
@@ -966,37 +959,37 @@ msgstr "प्रवृत्तिः"
 msgid "Picture in Picture"
 msgstr "चित्रे चित्रम्"
 
-#: ui/videoplayer/VideoControls.qml:106
+#: ui/videoplayer/VideoControls.qml:107
 #, kde-format
 msgctxt "@action:button"
 msgid "Video settings"
 msgstr "विडियो सेटिंग्स्"
 
-#: ui/videoplayer/VideoControls.qml:139
+#: ui/videoplayer/VideoControls.qml:140
 #, kde-format
 msgctxt "@action:button"
 msgid "Seek backward"
 msgstr "पश्चात्तापं अन्वेष्यताम्"
 
-#: ui/videoplayer/VideoControls.qml:181
+#: ui/videoplayer/VideoControls.qml:182
 #, kde-format
 msgctxt "@action:button"
 msgid "Play"
 msgstr "क्रीडतु"
 
-#: ui/videoplayer/VideoControls.qml:226
+#: ui/videoplayer/VideoControls.qml:227
 #, kde-format
 msgctxt "@action:button"
 msgid "Seek forward"
 msgstr "अग्रे अन्वेष्यताम्"
 
-#: ui/videoplayer/VideoControls.qml:269
+#: ui/videoplayer/VideoControls.qml:270
 #, kde-format
 msgctxt "@action:button"
 msgid "Fullscreen"
 msgstr "पूर्णपर्दे"
 
-#: ui/videoplayer/VideoControls.qml:296
+#: ui/videoplayer/VideoControls.qml:297
 #, kde-format
 msgctxt "@action:button"
 msgid "Picture-in-picture"
@@ -1097,3 +1090,7 @@ msgstr "स्पष्टः"
 #, kde-format
 msgid "Loading…"
 msgstr "लोडिंग..."
+
+#~ msgctxt "@title:window"
+#~ msgid "Settings"
+#~ msgstr "सेटिंग्स्"
