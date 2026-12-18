@@ -1068,7 +1068,3 @@ msgstr "清除"
 #, kde-format
 msgid "Loading…"
 msgstr "正在加载…"
-
-#~ msgctxt "@title:window"
-#~ msgid "Settings"
-#~ msgstr "设置"
