@@ -2,13 +2,14 @@
 # This file is distributed under the same license as the plasmatube package.
 #
 # SPDX-FileCopyrightText: 2024-2026 Toms Trasuns <toms.trasuns@posteo.net>
+# SPDX-FileCopyrightText: 2026 Rihards Priedītis <rprieditis@gmail.com>
 msgid ""
 msgstr ""
 "Project-Id-Version: plasmatube\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
 "POT-Creation-Date: 2026-12-17 00:59+0000\n"
-"PO-Revision-Date: 2026-11-11 15:35+0200\n"
-"Last-Translator: Toms Trasūns <toms.trasuns@posteo.net>\n"
+"PO-Revision-Date: 2026-12-23 10:47+0200\n"
+"Last-Translator: Rihards Priedītis <rprieditis@gmail.com>\n"
 "Language-Team: Latvian <kde-i18n-doc@kde.org>\n"
 "Language: lv\n"
 "MIME-Version: 1.0\n"
@@ -22,13 +23,13 @@ msgstr ""
 #: controllers/logincontroller.cpp:37
 #, kde-format
 msgid "Username or password is wrong."
-msgstr "Nepareizs lietotājvārds vai parole"
+msgstr "Nepareizs lietotājvārds vai parole."
 
 #: api/invidious/invidiousapi.cpp:397 api/peertube/peertubeapi.cpp:408
 #: api/piped/pipedapi.cpp:355
 #, kde-format
 msgid "Server returned no valid JSON."
-msgstr "Serveris atgrieza nederīgu JSON"
+msgstr "Serveris neatgrieza derīgu JSON."
 
 #: api/invidious/invidiousapi.cpp:406 api/peertube/peertubeapi.cpp:417
 #: api/piped/pipedapi.cpp:364
@@ -59,7 +60,7 @@ msgstr "„YouTube“ klients"
 #: main.cpp:56
 #, kde-format
 msgid "© 2019-2025 Linus Jahn, 2019-2025 KDE Community"
-msgstr "© 2019—2025 Linus Jahn, 2019—2025 KDE kopiena"
+msgstr "© 2019–2025 Linus Jahn, 2019–2025 KDE kopiena"
 
 #: main.cpp:57
 #, kde-format
@@ -177,7 +178,7 @@ msgstr "Video"
 #, kde-format
 msgctxt "@item:inmenu"
 msgid "Playlists"
-msgstr "Repertuāri"
+msgstr "Atskaņošanas saraksti"
 
 #: ui/ChannelPage.qml:188 ui/FeedPage.qml:59 ui/PlaylistPage.qml:55
 #, kde-format
@@ -189,7 +190,7 @@ msgstr "Nav neviena video"
 #, kde-format
 msgctxt "@info:placeholder"
 msgid "No Playlists"
-msgstr "Nav repertuāru"
+msgstr "Nav atskaņošanas sarakstu"
 
 #: ui/components/BottomNavBar.qml:71
 #, kde-format
@@ -234,12 +235,12 @@ msgstr "Kopīgošana neizdevās"
 #: ui/components/Sidebar.qml:127
 #, kde-format
 msgid "Trending"
-msgstr "Iegūst popularitāti"
+msgstr "Populāri"
 
 #: ui/components/Sidebar.qml:157 ui/PlaylistsPage.qml:13
 #, kde-format
 msgid "Playlists"
-msgstr "Repertuāri"
+msgstr "Atskaņošanas saraksti"
 
 #: ui/components/Sidebar.qml:172
 #, kde-format
@@ -368,12 +369,12 @@ msgstr "Atzīmēt kā skatītu"
 #: ui/components/VideoMenu.qml:81
 #, kde-format
 msgid "Add to Playlist…"
-msgstr "Pievienot repertuāram…"
+msgstr "Pievienot atskaņošanas sarakstam…"
 
 #: ui/components/VideoMenu.qml:88
 #, kde-format
 msgid "Remove from Playlist"
-msgstr "Noņemt no repertuāra"
+msgstr "Noņemt no atskaņošanas saraksta"
 
 #: ui/FeedPage.qml:34
 #, kde-format
@@ -424,7 +425,7 @@ msgstr "Nav publisko serveru"
 #: ui/loginflow/InstancesPage.qml:99
 #, kde-format
 msgid "Enter a server URL manually in the search field."
-msgstr "Meklēšanas laukā manuāli ievadiet servera URL adresi"
+msgstr "Meklēšanas laukā manuāli ievadiet servera URL adresi."
 
 #: ui/loginflow/SelectSourcePage.qml:20
 #, kde-format
@@ -466,7 +467,7 @@ msgstr "Pievienot „Piped“ avotu"
 #, kde-format
 msgctxt "@title:window"
 msgid "Welcome"
-msgstr "Laipni lūgti!"
+msgstr "Laipni lūdzam!"
 
 #: ui/loginflow/WelcomePage.qml:45
 #, kde-format
@@ -496,7 +497,7 @@ msgstr "Iestatījumi"
 #, kde-format
 msgctxt "@title:window"
 msgid "Log in"
-msgstr "Ierakstīties"
+msgstr "Pierakstīties"
 
 #: ui/LoginPage.qml:67
 #, kde-format
@@ -511,7 +512,7 @@ msgstr "Parole"
 #: ui/LoginPage.qml:96
 #, kde-format
 msgid "Log in"
-msgstr "Ierakstīties"
+msgstr "Pierakstīties"
 
 #: ui/LoginPage.qml:104
 #, kde-format
@@ -527,7 +528,7 @@ msgstr "Parole nevar būt tukša!"
 #, kde-format
 msgctxt "@title"
 msgid "Add to Playlist"
-msgstr "Pievienot repertuāram"
+msgstr "Pievienot atskaņošanas sarakstam"
 
 #: ui/PlaylistPage.qml:42
 #, kde-format
@@ -543,7 +544,7 @@ msgstr "Kārtot pēc:"
 #: ui/SearchPage.qml:92
 #, kde-format
 msgid "Rating"
-msgstr "Reitinga"
+msgstr "Vērtējums"
 
 #: ui/SearchPage.qml:104
 #, kde-format
@@ -569,7 +570,7 @@ msgstr "Nav rezultātu"
 #: ui/settings/AccountCard.qml:22
 #, kde-format
 msgid "Currently logged in as %1."
-msgstr "Šobrīd ierakstījāties kā %1."
+msgstr "Pašlaik ierakstīts kā %1."
 
 #: ui/settings/AccountCard.qml:39
 #, kde-format
@@ -581,7 +582,7 @@ msgstr "Izrakstīties"
 #, kde-format
 msgctxt "@action:button"
 msgid "Log in"
-msgstr "Ierakstīties"
+msgstr "Pierakstīties"
 
 #: ui/settings/AccountCard.qml:45
 #, kde-format
@@ -619,12 +620,12 @@ msgstr "Vai tiešām vēlaties noņemt šo avotu?"
 #: ui/settings/GeneralPage.qml:14 ui/settings/SettingsView.qml:15
 #, kde-format
 msgid "General"
-msgstr "Pamata"
+msgstr "Vispārīgi"
 
 #: ui/settings/GeneralPage.qml:22
 #, kde-format
 msgid "Preferred Video Quality"
-msgstr "Ieteicamā video kvalitāte"
+msgstr "Vēlamā video kvalitāte"
 
 #: ui/settings/GeneralPage.qml:23
 #, kde-format
@@ -719,7 +720,7 @@ msgstr "Izlaist sponsoru daļas"
 #: ui/settings/GeneralPage.qml:112
 #, kde-format
 msgid "Automatically skip sponsored segments in the video."
-msgstr "Automātiski izlaist video ietvertās sponsoru daļas"
+msgstr "Automātiski izlaist video ietvertās sponsoru daļas."
 
 #: ui/settings/InvidiousSourcePage.qml:15 ui/settings/PeerTubeSourcePage.qml:11
 #: ui/settings/PipedSourcePage.qml:11
@@ -748,12 +749,12 @@ msgstr ""
 #: ui/settings/InvidiousSourcePage.qml:58
 #, kde-format
 msgid "Default Page"
-msgstr "Noklusējuma mājaslapa"
+msgstr "Noklusējuma lapa"
 
 #: ui/settings/InvidiousSourcePage.qml:59
 #, kde-format
 msgid "The first page to load when switching to this source."
-msgstr "Pirmā ielādējamā mājaslapa, pārslēdzoties uz šo avotu."
+msgstr "Pirmā ielādējamā lapa, pārslēdzoties uz šo avotu."
 
 #: ui/settings/InvidiousSourcePage.qml:64
 #, kde-format
@@ -765,7 +766,7 @@ msgstr "Meklēt"
 #, kde-format
 msgctxt "@info Trending page"
 msgid "Trending"
-msgstr "Iegūst popularitāti"
+msgstr "Populāri"
 
 #: ui/settings/InvidiousSourcePage.qml:72
 #, kde-format
@@ -777,7 +778,7 @@ msgstr "Abonementi"
 #, kde-format
 msgctxt "@info Playlists page"
 msgid "Playlists"
-msgstr "Repertuāri"
+msgstr "Atskaņošanas saraksti"
 
 #: ui/settings/NetworkProxyPage.qml:16
 #, kde-format
@@ -813,7 +814,7 @@ msgstr "Lietotājs"
 #: ui/settings/NetworkProxyPage.qml:106
 #, kde-format
 msgid "Apply"
-msgstr "Pielietot"
+msgstr "Lietot"
 
 #: ui/settings/SettingsView.qml:21 ui/settings/SourcesPage.qml:17
 #, kde-format
@@ -845,7 +846,7 @@ msgstr "Pievienot avotu…"
 #, kde-format
 msgctxt "@title:window List of subscribed channels"
 msgid "Subscribed Channels"
-msgstr "Abonēt kanālus"
+msgstr "Abonētie kanāli"
 
 #: ui/SubscriptionListPage.qml:33
 #, kde-format
@@ -855,7 +856,7 @@ msgstr "Importēšana ir pabeigta"
 #: ui/SubscriptionListPage.qml:33
 #, kde-format
 msgid "Exporting Completed"
-msgstr "Eksportēšanas ir pabeigta"
+msgstr "Eksportēšana ir pabeigta"
 
 #: ui/SubscriptionListPage.qml:36
 #, kde-format
@@ -874,9 +875,9 @@ msgstr "Jau abonējat visus importētos kanālus."
 #, kde-format
 msgid "Exported %1 subscription."
 msgid_plural "Exported %1 subscriptions."
-msgstr[0] "Eksportēt %1 abonementu."
-msgstr[1] "Eksportēt %1 abonementus."
-msgstr[2] "Eksportēt %1 abonementu."
+msgstr[0] "Eksportēts %1 abonements."
+msgstr[1] "Eksportēti %1 abonementi."
+msgstr[2] "Eksportēts %1 abonementu."
 
 #: ui/SubscriptionListPage.qml:50
 #, kde-format
@@ -945,7 +946,7 @@ msgstr "Abonētie kanāli"
 #, kde-format
 msgctxt "@title Trending videos"
 msgid "Trending"
-msgstr "Iegūst popularitāti"
+msgstr "Populāri"
 
 #: ui/videoplayer/PictureInPictureVideo.qml:14
 #, kde-format
@@ -998,7 +999,7 @@ msgstr "Slēpt atskaņotāju"
 #, kde-format
 msgctxt "@action:button"
 msgid "Add to Playlist…"
-msgstr "Pievienot repertuāram…"
+msgstr "Pievienot atskaņošanas sarakstam…"
 
 #: ui/videoplayer/VideoPlayer.qml:181
 #, kde-format
@@ -1031,7 +1032,7 @@ msgstr "%1 patīk"
 #, kde-format
 msgctxt "@info"
 msgid "No description was set for this video."
-msgstr "Šim video nav apraksta"
+msgstr "Šim video nav apraksta."
 
 #: ui/videoplayer/VideoPlayer.qml:487
 #, kde-format
@@ -1068,7 +1069,7 @@ msgstr "Izlaist"
 #: ui/videoplayer/VideoQueueView.qml:35
 #, kde-format
 msgid "Queue"
-msgstr "Ierindot"
+msgstr "Rinda"
 
 #: ui/videoplayer/VideoQueueView.qml:44
 #, kde-format
