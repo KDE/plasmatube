@@ -8,7 +8,7 @@ msgstr ""
 "Project-Id-Version: plasmatube\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
 "POT-Creation-Date: 2026-12-17 00:59+0000\n"
-"PO-Revision-Date: 2026-12-23 10:47+0200\n"
+"PO-Revision-Date: 2026-12-29 13:04+0200\n"
 "Last-Translator: Rihards Priedītis <rprieditis@gmail.com>\n"
 "Language-Team: Latvian <kde-i18n-doc@kde.org>\n"
 "Language: lv\n"
@@ -301,7 +301,7 @@ msgstr "Abonēt%1"
 #: ui/components/SubscriptionButton.qml:73
 #, kde-format
 msgid "Please log in to subscribe to channels."
-msgstr "Lai abonētu kanālus, ierakstieties."
+msgstr "Lai abonētu kanālus, pierakstieties."
 
 #: ui/components/VideoGridItem.qml:72
 #, kde-format
@@ -570,7 +570,7 @@ msgstr "Nav rezultātu"
 #: ui/settings/AccountCard.qml:22
 #, kde-format
 msgid "Currently logged in as %1."
-msgstr "Pašlaik ierakstīts kā %1."
+msgstr "Pašlaik pierakstīts kā %1."
 
 #: ui/settings/AccountCard.qml:39
 #, kde-format
