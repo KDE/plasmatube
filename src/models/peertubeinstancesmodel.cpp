@@ -110,7 +110,8 @@ PeerTubeInstancesModel::PeerTubeInstance PeerTubeInstancesModel::fromSourceData(
 {
     PeerTubeInstance instance;
     instance.name = obj["name"_L1].toString();
-    instance.url = obj["host"_L1].toString();
+    // It's just the host, so assume HTTPS
+    instance.url = QStringLiteral("https://%1").arg(obj["host"_L1].toString());
     instance.shortDescription = obj["shortDescription"_L1].toString();
     instance.avatarUrl = obj["avatars"_L1].toArray().first().toObject()["url"_L1].toString();
 
